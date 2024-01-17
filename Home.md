@@ -2,6 +2,7 @@
 
 ### SSH key
 
+There are lots of tutorials on how to do that, e.g. [this one.](https://www.warp.dev/terminus/git-clone-ssh)
 
 ### Clone the repository
 
