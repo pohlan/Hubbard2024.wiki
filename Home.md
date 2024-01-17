@@ -86,3 +86,7 @@ pull: transfer changes from remote to local
 
 push: transfer changes from local to remote
 
+# Tutorial
+
+[This](https://learngitbranching.js.org/) tutorial might help visualize the commit tree.
+
