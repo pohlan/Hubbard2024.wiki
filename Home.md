@@ -34,16 +34,21 @@ Always work on your own branch so the main branch stays clean. When it's time to
 ### Commit and push
 
 Create a file within your local Hubbard2024 repository and work on it.
-At least once at the end of the day, commit changes.
+At least once at the end of the day, commit changes:
 
-First stage changes (necessary only if a new file was created):
+Checking the status is always a good idea to check what changes are going into the commit
+```
+$ git status
+```
+
+Then, if changes are clean and as intended, stage changes (necessary only if a new file was created):
 
 ```
 $ git add -A  # stage everything
 $ git add myfile1.py # stage only one file
 ```
 
-Then commit with a short descriptive comment:
+Finally, commit with a short descriptive comment:
 
 ```
 $ git commit -am "added feature xy"
@@ -73,19 +78,11 @@ or locally:
 $ git pull
 $ git checkout main
 $ git merge amy_num_modelling
+$ git push                     # closes the PR automatically
 ```
 
 **If something goes wrong, google is your friend!**
 
-# Vocabulary
-
-local: my laptop
-
-remote: everything that is on the github page
-
-pull: transfer changes from remote to local
-
-push: transfer changes from local to remote
 
 # Tutorial
 
